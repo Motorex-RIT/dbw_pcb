@@ -1,0 +1,7 @@
+# KiCad local preferences and history
+*.kicad_prl
+.history/
+_restore_backup_*/
+*-backups/
+~*.lck
+*.lck
