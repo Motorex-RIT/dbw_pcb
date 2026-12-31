@@ -4515,16 +4515,6 @@
 		)
 		(uuid "4154d307-0b49-4939-b487-7fd8d52713b4")
 	)
-	(text "PA_8\n"
-		(exclude_from_sim no)
-		(at 173.99 121.158 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "5effe471-8bfc-4b9a-855d-d93ea45b1950")
-	)
 	(text "PA_2"
 		(exclude_from_sim no)
 		(at 143.51 99.06 0)
@@ -4639,6 +4629,16 @@
 		)
 		(uuid "d35e44c6-2f0c-4bc6-8993-a66e09bd98b4")
 	)
+	(text "PA_1"
+		(exclude_from_sim no)
+		(at 145.542 95.758 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "e2b31b19-66cd-4985-8551-0e5f062acedf")
+	)
 	(text "PA_12"
 		(exclude_from_sim no)
 		(at 171.45 111.76 0)
@@ -4734,6 +4734,10 @@
 		(uuid "fb1dbd25-cdcd-42bb-b27a-f75d40664d1d")
 	)
 	(no_connect
+		(at 171.45 121.92)
+		(uuid "0b8a1f30-b89b-44e8-afed-b0801d99f7d5")
+	)
+	(no_connect
 		(at 171.45 129.54)
 		(uuid "1124f4ba-14a7-416b-86be-f12e929525ab")
 	)
@@ -4788,10 +4792,6 @@
 	(no_connect
 		(at 171.45 101.6)
 		(uuid "751346b0-3eb8-4e72-9568-cb6d40a26647")
-	)
-	(no_connect
-		(at 148.59 96.52)
-		(uuid "7cea6391-35fe-4307-a3b8-e9ffca6f9c30")
 	)
 	(no_connect
 		(at 171.45 106.68)
@@ -5251,7 +5251,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 99.06) (xy 148.59 99.06)
+			(xy 142.24 99.06) (xy 148.59 99.06)
 		)
 		(stroke
 			(width 0)
@@ -5268,16 +5268,6 @@
 			(type default)
 		)
 		(uuid "775e4c01-2ddc-447d-b739-32864c83e463")
-	)
-	(wire
-		(pts
-			(xy 171.45 121.92) (xy 179.07 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "77f129b2-268e-4728-95a8-39891a745922")
 	)
 	(wire
 		(pts
@@ -5561,6 +5551,16 @@
 	)
 	(wire
 		(pts
+			(xy 138.43 96.52) (xy 148.59 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca84069c-fefc-4593-806b-89719a1af3a9")
+	)
+	(wire
+		(pts
 			(xy 234.95 95.25) (xy 234.95 96.52)
 		)
 		(stroke
@@ -5740,7 +5740,7 @@
 		(uuid "2a6c272c-2da3-4838-b863-cee2d9ada45a")
 	)
 	(label "POT_OUT"
-		(at 140.97 99.06 180)
+		(at 142.24 99.06 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5919,6 +5919,16 @@
 		)
 		(uuid "ad7749a2-3209-4938-8c0c-09e615363867")
 	)
+	(label "Pout"
+		(at 138.43 96.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b44edb55-4499-4c18-9b90-95b3e6e466d8")
+	)
 	(label "D2"
 		(at 179.07 111.76 0)
 		(effects
@@ -5928,16 +5938,6 @@
 			(justify left bottom)
 		)
 		(uuid "b8e5ca1b-93ce-48ad-81fd-e12cc6395824")
-	)
-	(label "Pout"
-		(at 179.07 121.92 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "cc327d94-83b5-4e92-80ec-6940263c1a61")
 	)
 	(label "CAN_H"
 		(at 20.32 25.4 0)

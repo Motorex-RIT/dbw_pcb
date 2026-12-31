@@ -1,0 +1,61 @@
+Info: Processing symbol 'C1:Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm'.
+Info: Processing symbol 'H3:MountingHole:MountingHole_2.2mm_M2'.
+Info: Processing symbol 'C3:Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm'.
+Info: Processing symbol 'J3:Connector_JST:JST_XH_S2B-XH-A_1x02_P2.50mm_Horizontal'.
+Info: Processing symbol 'D1:PESD:SOT23-3'.
+Info: Processing symbol 'D2:LED_THT:LED_D3.0mm'.
+Info: Processing symbol 'H4:MountingHole:MountingHole_2.2mm_M2'.
+Info: Processing symbol 'D4:Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal'.
+Info: Processing symbol 'J2:Connector_JST:JST_XH_S3B-XH-A_1x03_P2.50mm_Horizontal'.
+Info: Processing symbol 'F1:Fuse:Fuseholder_Cylinder-5x20mm_Schurter_0031_8201_Horizontal_Open'.
+Info: Processing symbol 'IC1:Package_SO:SOIC-8_3.9x4.9mm_P1.27mm'.
+Info: Processing symbol 'FL1:PESD:FIL_DLW43SH101XK2L'.
+Info: Processing symbol 'H1:MountingHole:MountingHole_2.2mm_M2'.
+Info: Processing symbol 'J5:Connector_JST:JST_XH_S4B-XH-A_1x04_P2.50mm_Horizontal'.
+Info: Processing symbol 'H2:MountingHole:MountingHole_2.2mm_M2'.
+Info: Processing symbol 'J1:Connector_JST:JST_XH_S3B-XH-A_1x03_P2.50mm_Horizontal'.
+Info: Processing symbol 'J6:Connector_PinSocket_2.54mm:PinSocket_1x20_P2.54mm_Vertical'.
+Info: Processing symbol 'J7:Connector_PinSocket_2.54mm:PinSocket_1x20_P2.54mm_Vertical'.
+Info: Processing symbol 'J8:Connector_JST:JST_XH_S2B-XH-A_1x02_P2.50mm_Horizontal'.
+Info: Processing symbol 'J9:Connector_JST:JST_XH_S2B-XH-A_1x02_P2.50mm_Horizontal'.
+Info: Processing symbol 'J10:Connector_JST:JST_XH_S2B-XH-A_1x02_P2.50mm_Horizontal'.
+Info: Processing symbol 'Q1:Package_TO_SOT_THT:TO-220-3_Vertical'.
+Info: Processing symbol 'R1:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R2:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R3:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R4:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R6:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R8:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Updated J3 unit metadata.
+Updated J5 unit metadata.
+Updated C1 unit metadata.
+Reconnected J6 pin 15 from unconnected-(J6-Pin_15-Pad15) to /Pout.
+Updated J6 unit metadata.
+Updated C3 unit metadata.
+Add net unconnected-(J7-Pin_5-Pad5).
+Reconnected J7 pin 5 from /Pout to unconnected-(J7-Pin_5-Pad5).
+Updated J7 unit metadata.
+Updated D2 unit metadata.
+Updated J8 unit metadata.
+Updated D4 unit metadata.
+Updated J9 unit metadata.
+Updated F1 unit metadata.
+Updated J10 unit metadata.
+Updated H1 unit metadata.
+Updated Q1 unit metadata.
+Updated H2 unit metadata.
+Updated R1 unit metadata.
+Updated H3 unit metadata.
+Updated R2 unit metadata.
+Updated H4 unit metadata.
+Updated R3 unit metadata.
+Updated IC1 unit metadata.
+Updated R4 unit metadata.
+Updated J1 unit metadata.
+Updated R6 unit metadata.
+Updated J2 unit metadata.
+Updated R8 unit metadata.
+Removed unused net unconnected-(J6-Pin_15-Pad15).
+
+
+Info: Total warnings: 0, errors: 0.
